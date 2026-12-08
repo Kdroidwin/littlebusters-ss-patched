@@ -1,3 +1,4 @@
+# リトルバスターズ SS mod版
 Android17,Windows,macOS対応です。
 - [これ](https://github.com/Kdroidwin/littlebusters-ss-patched/releases/download/patched/littlebusters-ss-patched-patched.zip)をダウンロードし解凍
 - [OGplay](https://github.com/poping520/OGPlay)をインストール
@@ -8,8 +9,31 @@ Android17,Windows,macOS対応です。
 
 このやり方は非公式なやり方です。
 
+## MOD APK について
 
-あらすじ
+
+各 vol フォルダに「リトルバスターズ！SS_Vol.0X_mod.apk」を追加しました。
+
+・Google Play（Play ストアアプリ）が入っていない端末でもライセンス認証で止まらないよう、
+  アプリ内のライセンス確認（Prot 製 LVL ラッパー）を無効化し、常に「認証済み」として
+  起動するように改造したものです。
+・改造点は dex 内のみ（ライセンス確認スレッドを起動せず、認証済み状態で初期化。
+  進行ダイアログも表示しません）。ゲーム本体の so / データは無改変です。
+・署名は元 APK と同じ AOSP testkey なので、_base.apk が入っている端末なら
+  そのまま上書きインストール（更新）できます。アンインストールは不要です。
+  別途インストールしたい場合も同一署名なので共存はできません（上書きになります）。
+
+使い方は やり方.txt の 1 または 2 と同じです。
+  - データフォルダ（jp.co.product...g）は従来どおり
+    /storage/emulated/13/Android/data へコピーしてください（やり方2）。
+  - アプリ内からダウンロードする場合もそのまま動きます（やり方1）。
+
+注意
+  - ライセンス確認を飛ばしているため、Play ストア側の購入状態は参照しません。
+  - 各 vol は別パッケージなので、5 本ともインストール可能です。
+
+
+## あらすじ
 
 vol1 
 「神北小毬」を中心とした、「リトルバスターズ！」本編の物語の始まる前のストーリーとなっています。
