@@ -1,6 +1,6 @@
 # リトルバスターズ SS mod版
 Android17,Windows,macOS対応です。
-- [これ](https://github.com/Kdroidwin/littlebusters-ss-patched/releases/download/patched/littlebusters-ss-patched-patched.zip)をダウンロードし解凍
+- [ここからlittlebusters-ss-patched-patched.zip](https://github.com/Kdroidwin/littlebusters-ss-patched/releases/tag/patched)をダウンロードし解凍
 - [OGplay](https://github.com/poping520/OGPlay)をインストール
 - OGplayのゲームインポートからapkを選びapkファイルをインストール
 - OGplayでデータパックをvolフォルダの中のfilesフォルダを選択
